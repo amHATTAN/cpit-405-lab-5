@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>🏀 NBA Player Stats</h1>
+                <p class="subtitle">2024-25 Season Leaders</p>
+            </div>
+            <button id="darkModeBtn" class="theme-toggle">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </header>
+
+        <div class="controls">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search players...">
+            </div>
+            <div class="select-wrapper">
+                <select id="teamFilter">
+                    <option value="All">All Teams</option>
+                    <option value="PHI">Philadelphia 76ers</option>
+                    <option value="NYK">New York Knicks</option>
+                    <option value="OKC">Oklahoma City Thunder</option>
+                    <option value="CLE">Cleveland Cavaliers</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table id="playerTable">
+                <thead>
+                    <tr>
+                        <th>Player</th>
+                        <th>Team</th>
+                        <th>PPG</th>
+                        <th>RPG</th>
+                        <th>APG</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
